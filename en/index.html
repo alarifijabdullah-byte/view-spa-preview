@@ -25,6 +25,7 @@
 <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/cormorant-latin-300.woff2">
 <link rel="stylesheet" href="../assets/fonts/fonts.css">
 <link rel="stylesheet" href="../assets/css/site.css">
+<script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"DaySpa","@id":"https://view-spa.com/#business","name":"View Spa Olaya","description":"A men’s centre for massage, Moroccan bath and steam in Olaya, Riyadh. Choose a service and message us on WhatsApp to arrange your visit.","url":"https://view-spa.com/en/","telephone":"+966599318619","image":"https://view-spa.com/assets/img/og-facade-1200.jpg","logo":"https://view-spa.com/assets/img/logo-olaya-640.webp","hasMap":"https://maps.app.goo.gl/Xf6zrBSw4MUdJZVf7","address":{"@type":"PostalAddress","streetAddress":"King Fahd Road, behind Taiba Markets, Olaya","addressLocality":"Riyadh","postalCode":"12271","addressCountry":"SA"}}</script>
 </head>
 <body>
@@ -40,7 +41,7 @@
     </nav>
     <div class="hdr__act">
       <a class="hdr__lang" href="../index.html" data-base="../index.html" data-lang-switch lang="ar" hreflang="ar">العربية</a>
-      <a class="btn btn--line hdr__book" href="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20at%20the%20Olaya%20branch." target="_blank" rel="noopener">Book</a>
+      <a class="btn btn--small hdr__book" href="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20at%20the%20Olaya%20branch." target="_blank" rel="noopener">Book</a>
       <button class="hdr__menu" type="button" data-menu-open hidden aria-haspopup="dialog" aria-controls="menu" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 8.5h18M3 15.5h18" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></button>
     </div>
   </div>
@@ -56,7 +57,7 @@
       <ul class="menu__links"><li><a href="#services">Services</a></li><li><a href="#venue">The venue</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#location">Location</a></li><li><a href="#booking">Booking</a></li></ul>
     </nav>
     <div class="menu__foot">
-      <a class="btn btn--solid" href="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20at%20the%20Olaya%20branch." target="_blank" rel="noopener">Book on WhatsApp</a>
+      <a class="btn" href="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20at%20the%20Olaya%20branch." target="_blank" rel="noopener">Book on WhatsApp</a>
       <a class="menu__tel" href="tel:+966599318619"><bdi>0599318619</bdi></a>
       <a class="menu__lang" href="../index.html" data-base="../index.html" data-lang-switch lang="ar" hreflang="ar">العربية</a>
     </div>
@@ -66,250 +67,233 @@
 <main id="main">
 
   <section class="hero" id="top">
-    <picture class="hero__img">
+    <picture class="hero__img" data-shutter-load>
       <source media="(max-width: 720px)" srcset="../assets/img/room-tall-720.webp 720w, ../assets/img/room-tall-1198.webp 1198w" sizes="100vw" width="1198" height="1600">
       <img src="../assets/img/room-wide-1672.webp" srcset="../assets/img/room-wide-960.webp 960w, ../assets/img/room-wide-1672.webp 1672w" sizes="100vw" width="1672" height="941" alt="A treatment room at View Spa Olaya: a massage bed, marble and wood walls, and warm concealed lighting" fetchpriority="high" decoding="async">
     </picture>
     <div class="hero__shade" aria-hidden="true"></div>
-    <div class="wrap hero__in">
-      <p class="eyebrow">View Spa · Olaya, Riyadh</p>
-      <h1 class="hero__title">Room to slow down</h1>
-      <p class="hero__sub">Massage and Moroccan bath sessions, at a time you choose for yourself.</p>
-      <div class="hero__cta" data-hero-cta>
-        <a class="btn btn--solid" href="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20at%20the%20Olaya%20branch." target="_blank" rel="noopener">Book on WhatsApp</a>
-        <a class="btn btn--line" href="#services">View services</a>
+    <div class="hero__in">
+      <h1 class="hero__title"><span class="line"><span data-line style="--i:0">Room to</span></span><span class="line"><span data-line style="--i:1">slow down</span></span></h1>
+      <div class="hero__mid">
+        <p class="hero__say">A men’s centre for massage, Moroccan bath and steam in Olaya, Riyadh.</p>
+        <a class="btn" href="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20at%20the%20Olaya%20branch." target="_blank" rel="noopener" data-hero-cta>Book on WhatsApp</a>
       </div>
-    </div>
-    <div class="wrap">
-      <ul class="hero__facts"><li>Men’s centre</li><li>Olaya, King Fahd Road</li><li>Booking by WhatsApp</li></ul>
     </div>
   </section>
 
-  <section class="about sec sec--ivory" id="about">
-    <div class="wrap about__grid">
-      <div class="about__text" data-reveal>
-        <p class="label">The place</p>
-        <h2 class="statement">A pause from the pace of your day, in quiet rooms of marble, wood and warm light.</h2>
-        <div class="about__body"><p>At the Olaya branch you choose the massage style that suits you: calm Swedish strokes, the pressure and stretching of Thai massage, the warmth of hot stones, or cupping. Alongside them, a Moroccan bath and a steam bath.</p><p>The team explains each service, its duration and its price when you get in touch, then arranges a time that suits your day.</p></div>
-      </div>
-      <figure class="about__fig" data-reveal>
-        <img src="../assets/img/corridor-540.webp" srcset="../assets/img/corridor-540.webp 540w" sizes="(min-width: 900px) 30vw, 100vw" width="540" height="960" alt="A corridor inside View Spa Olaya with wooden doors, ending in a staircase under warm light" decoding="async" loading="lazy">
-        <figcaption>A corridor inside the branch, a still from the branch film</figcaption>
+  <section class="about" id="about">
+    <div class="about__pin">
+      <h2 class="about__title"><span>Marble, wood</span> <span>and warm light</span></h2>
+    </div>
+    <div class="about__flow">
+      <figure class="pass pass--a">
+        <div class="pass__img" data-shutter><img src="../assets/img/room-tall-1198.webp" srcset="../assets/img/room-tall-720.webp 720w, ../assets/img/room-tall-1198.webp 1198w" sizes="(min-width: 900px) 26vw, 72vw" width="1198" height="1600" alt="A treatment room seen from above, with a massage bed and a marble wall" decoding="async" loading="lazy"></div>
+        <figcaption data-reveal>
+          <p>A pause from the pace of your day, in quiet rooms. You choose the massage style that suits you: Swedish, Thai, hot stones or cupping.</p>
+          <span class="note">A treatment room, another angle</span>
+        </figcaption>
+      </figure>
+      <figure class="pass pass--b">
+        <div class="pass__img" data-shutter><img src="../assets/img/steam-room-540.webp" srcset="../assets/img/steam-room-540.webp 540w" sizes="(min-width: 900px) 26vw, 72vw" width="540" height="960" alt="A stone bench inside a glass room filled with steam" decoding="async" loading="lazy"></div>
+        <figcaption data-reveal>
+          <p>Alongside massage, a Moroccan bath and a steam bath.</p>
+          <span class="note">A steam room, a still from the branch film</span>
+        </figcaption>
+      </figure>
+      <figure class="pass pass--a">
+        <div class="pass__img" data-shutter><img src="../assets/img/corridor-540.webp" srcset="../assets/img/corridor-540.webp 540w" sizes="(min-width: 900px) 26vw, 72vw" width="540" height="960" alt="A corridor inside View Spa Olaya with wooden doors, ending in a staircase under warm light" decoding="async" loading="lazy"></div>
+        <figcaption data-reveal>
+          <p>The team explains each service, its duration and its price when you get in touch, then arranges a time that suits your day.</p>
+          <span class="note">A corridor inside the branch, a still from the branch film</span>
+        </figcaption>
       </figure>
     </div>
   </section>
 
-  <section class="services sec sec--char" id="services">
-    <div class="wrap">
-      <header class="sec__head" data-reveal>
-        <p class="label">Services</p>
-        <h2>Six services, in two chapters</h2>
-        <p class="lede">Duration and price depend on the service. The team confirms both when you get in touch.</p>
-      </header>
-
-        <article class="chapter chapter--massage" data-reveal>
-          <figure class="chapter__fig">
-            <img src="../assets/img/concept-massage-880.webp" srcset="../assets/img/concept-massage-560.webp 560w, ../assets/img/concept-massage-880.webp 880w" sizes="(min-width: 900px) 38vw, 100vw" width="880" height="1168" alt="Illustrative image: black massage stones, a folded towel and a bottle of oil on a wooden ledge in front of a marble wall" decoding="async" loading="lazy">
-            <figcaption class="tag">Illustrative image</figcaption>
-          </figure>
-          <div class="chapter__body">
-            <p class="chapter__num">01</p>
-            <h3>Massage</h3>
-            <p class="chapter__text">Four styles. The choice starts with what feels right to you.</p>
-            <ul class="menu-list">
-            <li id="swedish-massage">
-              <div>
-                <h4>Swedish massage</h4>
-                <p>A calm rhythm and flowing strokes, at the pressure you ask for.</p>
-              </div>
-              <a class="enq" href="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20a%20Swedish%20massage%20at%20the%20Olaya%20branch." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Swedish massage">Enquire <svg class="arr" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a>
-            </li>
-            <li id="thai-massage">
-              <div>
-                <h4>Thai massage</h4>
-                <p>Pressure and stretching, at a livelier pace.</p>
-              </div>
-              <a class="enq" href="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20a%20Thai%20massage%20at%20the%20Olaya%20branch." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Thai massage">Enquire <svg class="arr" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a>
-            </li>
-            <li id="hot-stones">
-              <div>
-                <h4>Hot stone massage</h4>
-                <p>The warmth of stones with massage, at the temperature you prefer.</p>
-              </div>
-              <a class="enq" href="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20a%20hot%20stone%20massage%20at%20the%20Olaya%20branch." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Hot stone massage">Enquire <svg class="arr" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a>
-            </li>
-            <li id="cupping-massage">
-              <div>
-                <h4>Cupping massage</h4>
-                <p>A style built around cups. The team explains how it works before you choose.</p>
-              </div>
-              <a class="enq" href="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20a%20cupping%20massage%20at%20the%20Olaya%20branch." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Cupping massage">Enquire <svg class="arr" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a>
-            </li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="chapter chapter--bath" data-reveal>
-          <figure class="chapter__fig">
-            <img src="../assets/img/concept-steam-880.webp" srcset="../assets/img/concept-steam-560.webp 560w, ../assets/img/concept-steam-880.webp 880w" sizes="(min-width: 900px) 38vw, 100vw" width="880" height="1168" alt="Illustrative image: a brass bowl, a scrubbing glove and a towel on a stone bench in light steam" decoding="async" loading="lazy">
-            <figcaption class="tag">Illustrative image</figcaption>
-          </figure>
-          <div class="chapter__body">
-            <p class="chapter__num">02</p>
-            <h3>Bath and steam</h3>
-            <p class="chapter__text">Time in the warmth, and body care in the steps of the Moroccan bath.</p>
-            <ul class="menu-list">
-            <li id="moroccan-hammam">
-              <div>
-                <h4>Moroccan bath</h4>
-                <p>Body care in the steps of the Moroccan bath. Ask the team how to prepare and what to bring.</p>
-              </div>
-              <a class="enq" href="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20a%20Moroccan%20bath%20at%20the%20Olaya%20branch." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Moroccan bath">Enquire <svg class="arr" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a>
-            </li>
-            <li id="steam-bath">
-              <div>
-                <h4>Steam bath</h4>
-                <p>Time in warmth and quiet. Ask about the facilities before your visit.</p>
-              </div>
-              <a class="enq" href="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20a%20steam%20bath%20at%20the%20Olaya%20branch." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Steam bath">Enquire <svg class="arr" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a>
-            </li>
-            </ul>
-          </div>
-        </article>
-      <p class="services__note">If you have a health condition, an allergy or an injury, mention it before booking, and consult a health professional if needed.</p>
-    </div>
-  </section>
-
-  <section class="venue sec sec--brown" id="venue">
-    <div class="wrap">
-      <header class="sec__head" data-reveal>
-        <p class="label">The venue</p>
-        <h2>See the branch before you visit</h2>
-        <p class="lede">The facade, the reception and the rooms. Photographs and two short films from the Olaya branch.</p>
-      </header>
-      <figure class="venue__facade" data-reveal>
-        <img src="../assets/img/facade-wide-1672.webp" srcset="../assets/img/facade-wide-960.webp 960w, ../assets/img/facade-wide-1672.webp 1672w" sizes="(min-width: 1400px) 1240px, 92vw" width="1672" height="941" alt="The facade of View Spa Olaya at night: vertical gold slats and a lit sign with the centre’s name" decoding="async" loading="lazy">
-        <figcaption>The facade at night</figcaption>
-      </figure>
-      <div class="venue__row">
-
-          <figure class="vid" data-reveal>
-            <div class="vid__frame">
-              <video preload="none" playsinline controls width="540" height="960" poster="../assets/video/tour-poster.jpg" aria-label="A walk through the branch">
-                <source src="../assets/video/tour-olaya.mp4" type="video/mp4">
-              </video>
-              <button class="vid__play" type="button" data-play hidden aria-label="Play video: a walk through the branch, 25 seconds"><span class="vid__icon"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span>Play · 25 sec</span></button>
-            </div>
-            <figcaption>A walk through the branch</figcaption>
-          </figure>
-          <figure class="venue__room" data-reveal>
-            <img src="../assets/img/room-tall-1198.webp" srcset="../assets/img/room-tall-720.webp 720w, ../assets/img/room-tall-1198.webp 1198w" sizes="(min-width: 900px) 36vw, 100vw" width="1198" height="1600" alt="A treatment room: a massage bed, a wooden shelf and a marble wall" decoding="async" loading="lazy">
-            <figcaption>A treatment room</figcaption>
-          </figure>
-
-          <figure class="vid" data-reveal>
-            <div class="vid__frame">
-              <video preload="none" playsinline controls width="540" height="960" poster="../assets/video/spa-poster.jpg" aria-label="Reception and corridors">
-                <source src="../assets/video/spa-olaya.mp4" type="video/mp4">
-              </video>
-              <button class="vid__play" type="button" data-play hidden aria-label="Play video: reception and corridors, 25 seconds"><span class="vid__icon"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span>Play · 25 sec</span></button>
-            </div>
-            <figcaption>Reception and corridors</figcaption>
-          </figure>
+  <section class="svc" id="services">
+    <div class="svc__grid">
+      <div class="svc__head">
+        <h2 data-reveal>Choose your session</h2>
+        <p class="lede" data-reveal style="--i:1">Duration and price depend on the service. The team confirms both when you get in touch.</p>
       </div>
-    </div>
-  </section>
-
-  <section class="gallery sec sec--ivory" id="gallery">
-    <div class="wrap">
-      <header class="sec__head" data-reveal>
-        <p class="label">Gallery</p>
-        <h2>Photographs from the Olaya branch</h2>
-      </header>
-      <ul class="gal" data-gallery>
-          <li>
-            <a href="../assets/img/room-wide-1672.webp" data-lb data-caption="A treatment room" data-alt="A treatment room with a massage bed, a dark sofa, and marble and wood walls" data-w="1672" data-h="941" aria-label="Enlarge image: A treatment room">
-              <img src="../assets/img/room-wide-1672.webp" srcset="../assets/img/room-wide-960.webp 960w, ../assets/img/room-wide-1672.webp 1672w" sizes="(min-width: 900px) 30vw, 46vw" width="1672" height="941" alt="A treatment room with a massage bed, a dark sofa, and marble and wood walls" decoding="async" loading="lazy">
-              <span class="gal__cap" aria-hidden="true">A treatment room</span>
-            </a>
-          </li>
-          <li>
-            <a href="../assets/img/massage-room-900.webp" data-lb data-caption="The massage bed" data-alt="A massage bed beside a wooden shelf and a mirror" data-w="900" data-h="1600" aria-label="Enlarge image: The massage bed">
-              <img src="../assets/img/massage-room-900.webp" srcset="../assets/img/massage-room-560.webp 560w, ../assets/img/massage-room-900.webp 900w" sizes="(min-width: 900px) 30vw, 46vw" width="900" height="1600" alt="A massage bed beside a wooden shelf and a mirror" decoding="async" loading="lazy">
-              <span class="gal__cap" aria-hidden="true">The massage bed</span>
-            </a>
-          </li>
-          <li>
-            <a href="../assets/img/entrance-tall-941.webp" data-lb data-caption="The entrance" data-alt="The branch entrance at night with its lit sign" data-w="941" data-h="1672" aria-label="Enlarge image: The entrance">
-              <img src="../assets/img/entrance-tall-941.webp" srcset="../assets/img/entrance-tall-600.webp 600w, ../assets/img/entrance-tall-941.webp 941w" sizes="(min-width: 900px) 30vw, 46vw" width="941" height="1672" alt="The branch entrance at night with its lit sign" decoding="async" loading="lazy">
-              <span class="gal__cap" aria-hidden="true">The entrance</span>
-            </a>
-          </li>
-          <li>
-            <a href="../assets/img/facade-wide-1672.webp" data-lb data-caption="The facade" data-alt="The branch facade at night with vertical gold slats" data-w="1672" data-h="941" aria-label="Enlarge image: The facade">
-              <img src="../assets/img/facade-wide-1672.webp" srcset="../assets/img/facade-wide-960.webp 960w, ../assets/img/facade-wide-1672.webp 1672w" sizes="(min-width: 900px) 30vw, 46vw" width="1672" height="941" alt="The branch facade at night with vertical gold slats" decoding="async" loading="lazy">
-              <span class="gal__cap" aria-hidden="true">The facade</span>
-            </a>
-          </li>
-          <li>
-            <a href="../assets/img/room-tall-1198.webp" data-lb data-caption="A treatment room, another angle" data-alt="A treatment room seen from above, with a massage bed and a marble wall" data-w="1198" data-h="1600" aria-label="Enlarge image: A treatment room, another angle">
-              <img src="../assets/img/room-tall-1198.webp" srcset="../assets/img/room-tall-720.webp 720w, ../assets/img/room-tall-1198.webp 1198w" sizes="(min-width: 900px) 30vw, 46vw" width="1198" height="1600" alt="A treatment room seen from above, with a massage bed and a marble wall" decoding="async" loading="lazy">
-              <span class="gal__cap" aria-hidden="true">A treatment room, another angle</span>
-            </a>
-          </li>
-          <li class="gal__crop">
-            <a href="../assets/img/jacuzzi-814.webp" data-lb data-caption="The jacuzzi" data-alt="A jacuzzi tub under blue light" data-w="814" data-h="1448" aria-label="Enlarge image: The jacuzzi">
-              <img src="../assets/img/jacuzzi-814.webp" srcset="../assets/img/jacuzzi-560.webp 560w, ../assets/img/jacuzzi-814.webp 814w" sizes="(min-width: 900px) 30vw, 46vw" width="814" height="1448" alt="A jacuzzi tub under blue light" decoding="async" loading="lazy">
-              <span class="gal__cap" aria-hidden="true">The jacuzzi</span>
-            </a>
-          </li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="loc sec sec--char" id="location">
-    <div class="wrap loc__grid">
-      <div class="loc__text" data-reveal>
-        <p class="label">Location and contact</p>
-        <h2>Olaya, King Fahd Road</h2>
-        <dl class="facts">
-          <div><dt>Address</dt><dd>King Fahd Road, behind Taiba Markets, Olaya, Riyadh</dd></div>
-          <div><dt>Phone</dt><dd><a href="tel:+966599318619"><bdi>0599318619</bdi></a></dd></div>
-          <div><dt>WhatsApp</dt><dd><a href="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20at%20the%20Olaya%20branch." target="_blank" rel="noopener">Message us on WhatsApp</a></dd></div>
-          <div><dt>Opening hours</dt><dd class="facts__note">Open 24 hours, according to the branch’s Google Maps page. Confirm the time on WhatsApp before you visit.</dd></div>
-        </dl>
-        <p class="loc__links">
-          <a class="textlink" href="https://maps.app.goo.gl/Xf6zrBSw4MUdJZVf7" target="_blank" rel="noopener">Visitor reviews on Google Maps <svg class="arr" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a>
-        </p>
-      </div>
-      <div class="map" data-map data-src="https://www.google.com/maps?q=%D9%81%D9%8A%D9%88+%D8%B3%D8%A8%D8%A7+%7C+%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D8%A7,+Olaya+St,+King+Fahd,+Riyadh+12271&ftid=0x3e2f1db3385ac7eb:0xb69c8f4ca3a68a79&output=embed" data-title="Map showing View Spa Olaya" data-reveal>
-        <div class="map__ph">
-          <p class="map__addr">King Fahd Road, behind Taiba Markets, Olaya, Riyadh</p>
-          <div class="map__act">
-            <button class="btn btn--line" type="button" data-map-load hidden>Show the map</button>
-            <a class="btn btn--solid" href="https://maps.app.goo.gl/Xf6zrBSw4MUdJZVf7" target="_blank" rel="noopener">Open in Google Maps</a>
-          </div>
-          <p class="map__note" data-map-note hidden>The map loads from Google only when you press the button.</p>
+      <div class="svc__stage">
+        <div class="svc__frame" data-svc-frame>
+            <img src="../assets/img/room-tall-1198.webp" srcset="../assets/img/room-tall-720.webp 720w, ../assets/img/room-tall-1198.webp 1198w" sizes="(min-width: 900px) 34vw, 100vw" width="1198" height="1600" alt="A treatment room seen from above, with a massage bed and a marble wall" decoding="async" loading="lazy" data-shot="room-tall" class="is-on">
+            <img src="../assets/img/room-wide-1672.webp" srcset="../assets/img/room-wide-960.webp 960w, ../assets/img/room-wide-1672.webp 1672w" sizes="(min-width: 900px) 34vw, 100vw" width="1672" height="941" alt="A treatment room with a massage bed, a dark sofa, and marble and wood walls" decoding="async" loading="lazy" data-shot="room-wide">
+            <img src="../assets/img/concept-massage-880.webp" srcset="../assets/img/concept-massage-560.webp 560w, ../assets/img/concept-massage-880.webp 880w" sizes="(min-width: 900px) 34vw, 100vw" width="880" height="1168" alt="Illustrative image: black massage stones, a folded towel and a bottle of oil on a wooden ledge in front of a marble wall" decoding="async" loading="lazy" data-shot="concept-massage">
+            <img src="../assets/img/massage-room-900.webp" srcset="../assets/img/massage-room-560.webp 560w, ../assets/img/massage-room-900.webp 900w" sizes="(min-width: 900px) 34vw, 100vw" width="900" height="1600" alt="A massage bed beside a wooden shelf and a mirror" decoding="async" loading="lazy" data-shot="massage-room">
+            <img src="../assets/img/concept-steam-880.webp" srcset="../assets/img/concept-steam-560.webp 560w, ../assets/img/concept-steam-880.webp 880w" sizes="(min-width: 900px) 34vw, 100vw" width="880" height="1168" alt="Illustrative image: a brass bowl, a scrubbing glove and a towel on a stone bench in light steam" decoding="async" loading="lazy" data-shot="concept-steam">
+            <img src="../assets/img/steam-room-540.webp" srcset="../assets/img/steam-room-540.webp 540w" sizes="(min-width: 900px) 34vw, 100vw" width="540" height="960" alt="A stone bench inside a glass room filled with steam" decoding="async" loading="lazy" data-shot="steam-room">
         </div>
+        <p class="note svc__cap" data-svc-cap>A treatment room, another angle</p>
+      </div>
+      <div class="svc__list">
+
+          <h3 class="svc__group" data-reveal>Massage</h3>
+          <ul class="svc__rows">
+            <li class="row is-active" id="swedish-massage" data-row data-shot="room-tall" data-cap="A treatment room, another angle" data-name="Swedish massage" data-wa="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20a%20Swedish%20massage%20at%20the%20Olaya%20branch.">
+              <h4>Swedish massage</h4>
+              <p>A calm rhythm and flowing strokes, at the pressure you ask for.</p>
+              <a class="textlink" href="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20a%20Swedish%20massage%20at%20the%20Olaya%20branch." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Swedish massage">Enquire on WhatsApp <svg class="arr" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a>
+            </li>
+            <li class="row" id="thai-massage" data-row data-shot="room-wide" data-cap="A treatment room" data-name="Thai massage" data-wa="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20a%20Thai%20massage%20at%20the%20Olaya%20branch.">
+              <h4>Thai massage</h4>
+              <p>Pressure and stretching, at a livelier pace.</p>
+              <a class="textlink" href="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20a%20Thai%20massage%20at%20the%20Olaya%20branch." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Thai massage">Enquire on WhatsApp <svg class="arr" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a>
+            </li>
+            <li class="row" id="hot-stones" data-row data-shot="concept-massage" data-cap="Illustrative image" data-name="Hot stone massage" data-wa="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20a%20hot%20stone%20massage%20at%20the%20Olaya%20branch.">
+              <h4>Hot stone massage</h4>
+              <p>The warmth of stones with massage, at the temperature you prefer.</p>
+              <a class="textlink" href="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20a%20hot%20stone%20massage%20at%20the%20Olaya%20branch." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Hot stone massage">Enquire on WhatsApp <svg class="arr" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a>
+            </li>
+            <li class="row" id="cupping-massage" data-row data-shot="massage-room" data-cap="The massage bed" data-name="Cupping massage" data-wa="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20a%20cupping%20massage%20at%20the%20Olaya%20branch.">
+              <h4>Cupping massage</h4>
+              <p>A style built around cups. The team explains how it works before you choose.</p>
+              <a class="textlink" href="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20a%20cupping%20massage%20at%20the%20Olaya%20branch." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Cupping massage">Enquire on WhatsApp <svg class="arr" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a>
+            </li>
+          </ul>
+
+          <h3 class="svc__group" data-reveal>Bath and steam</h3>
+          <ul class="svc__rows">
+            <li class="row" id="moroccan-hammam" data-row data-shot="concept-steam" data-cap="Illustrative image" data-name="Moroccan bath" data-wa="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20a%20Moroccan%20bath%20at%20the%20Olaya%20branch.">
+              <h4>Moroccan bath</h4>
+              <p>Body care in the steps of the Moroccan bath. Ask the team how to prepare and what to bring.</p>
+              <a class="textlink" href="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20a%20Moroccan%20bath%20at%20the%20Olaya%20branch." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Moroccan bath">Enquire on WhatsApp <svg class="arr" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a>
+            </li>
+            <li class="row" id="steam-bath" data-row data-shot="steam-room" data-cap="A steam room, a still from the branch film" data-name="Steam bath" data-wa="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20a%20steam%20bath%20at%20the%20Olaya%20branch.">
+              <h4>Steam bath</h4>
+              <p>Time in warmth and quiet. Ask about the facilities before your visit.</p>
+              <a class="textlink" href="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20a%20steam%20bath%20at%20the%20Olaya%20branch." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Steam bath">Enquire on WhatsApp <svg class="arr" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a>
+            </li>
+          </ul>
+        <p class="note svc__note">If you have a health condition, an allergy or an injury, mention it before booking, and consult a health professional if needed.</p>
       </div>
     </div>
   </section>
 
-  <section class="book sec sec--brown" id="booking">
-    <div class="book__slats" aria-hidden="true"></div>
-    <div class="wrap book__grid">
-      <div class="book__text" data-reveal>
-        <p class="label">Booking</p>
-        <h2>Reserve your time</h2>
-        <p class="lede">Choose a service and we open WhatsApp with a ready message for you to review and send yourself. Your appointment is confirmed once you agree it with the branch team.</p>
+  <section class="venue" id="venue">
+    <article class="chap chap--1" data-chap>
+      <h2 class="chap__title" data-reveal>See the branch before you visit</h2>
+      <div class="chap__media chap__media--film" data-film>
+          <video muted loop playsinline controls preload="none" width="540" height="960" poster="../assets/video/tour-poster.jpg" aria-label="See the branch before you visit">
+            <source src="../assets/video/tour-olaya.mp4" type="video/mp4">
+          </video>
+          <button class="chap__toggle" type="button" data-film-toggle hidden aria-pressed="false" data-pause="Pause the film" data-resume="Play the film" aria-label="Play the film"><span data-ico-play><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span data-ico-pause hidden><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13M16 5.5v13" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></button>
+        </div>
+      <div class="chap__foot" data-reveal style="--i:1">
+        <p>A 25-second walk from the entrance to the rooms, without sound.</p>
+        <a class="textlink" href="#location">Location and contact <svg class="arr" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a>
       </div>
-      <form class="composer" action="https://wa.me/966599318619" method="get" target="_blank" rel="noopener" data-composer data-wa="966599318619" data-reveal>
+    </article>
+    <article class="chap chap--2" data-chap>
+      <h3 class="chap__title" data-reveal>The jacuzzi</h3>
+      <div class="chap__media chap__media--photo" data-shutter><img src="../assets/img/jacuzzi-814.webp" srcset="../assets/img/jacuzzi-560.webp 560w, ../assets/img/jacuzzi-814.webp 814w" sizes="(min-width: 900px) 40vw, 80vw" width="814" height="1448" alt="A jacuzzi tub under blue light" decoding="async" loading="lazy"></div>
+      <div class="chap__foot" data-reveal style="--i:1">
+        <p>The jacuzzi tub at the branch. Ask the team whether it is available before your visit.</p>
+        <a class="textlink" href="#gallery">All photographs <svg class="arr" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a>
+      </div>
+    </article>
+    <article class="chap chap--3" data-chap>
+      <h3 class="chap__title" data-reveal>Reception and corridors</h3>
+      <div class="chap__media chap__media--film" data-film>
+          <video muted loop playsinline controls preload="none" width="540" height="960" poster="../assets/video/spa-poster.jpg" aria-label="Reception and corridors">
+            <source src="../assets/video/spa-olaya.mp4" type="video/mp4">
+          </video>
+          <button class="chap__toggle" type="button" data-film-toggle hidden aria-pressed="false" data-pause="Pause the film" data-resume="Play the film" aria-label="Play the film"><span data-ico-play><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span data-ico-pause hidden><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13M16 5.5v13" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></button>
+        </div>
+      <div class="chap__foot" data-reveal style="--i:1">
+        <p>25 seconds in reception and the corridors, without sound.</p>
+        
+      </div>
+    </article>
+  </section>
+
+  <section class="gal" id="gallery">
+    <h2 class="gal__title" data-reveal>Photographs from the Olaya branch <span>9</span></h2>
+    <ul class="gal__row" data-gallery data-reveal style="--i:1">
+        <li>
+          <a href="../assets/img/room-wide-1672.webp" data-lb data-caption="A treatment room" data-alt="A treatment room with a massage bed, a dark sofa, and marble and wood walls" data-w="1672" data-h="941" aria-label="Enlarge image: A treatment room">
+            <img src="../assets/img/room-wide-1672.webp" srcset="../assets/img/room-wide-960.webp 960w, ../assets/img/room-wide-1672.webp 1672w" sizes="(min-width: 900px) 13vw, 34vw" width="1672" height="941" alt="A treatment room with a massage bed, a dark sofa, and marble and wood walls" decoding="async" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a href="../assets/img/massage-room-900.webp" data-lb data-caption="The massage bed" data-alt="A massage bed beside a wooden shelf and a mirror" data-w="900" data-h="1600" aria-label="Enlarge image: The massage bed">
+            <img src="../assets/img/massage-room-900.webp" srcset="../assets/img/massage-room-560.webp 560w, ../assets/img/massage-room-900.webp 900w" sizes="(min-width: 900px) 13vw, 34vw" width="900" height="1600" alt="A massage bed beside a wooden shelf and a mirror" decoding="async" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a href="../assets/img/entrance-tall-941.webp" data-lb data-caption="The entrance" data-alt="The branch entrance at night with its lit sign" data-w="941" data-h="1672" aria-label="Enlarge image: The entrance">
+            <img src="../assets/img/entrance-tall-941.webp" srcset="../assets/img/entrance-tall-600.webp 600w, ../assets/img/entrance-tall-941.webp 941w" sizes="(min-width: 900px) 13vw, 34vw" width="941" height="1672" alt="The branch entrance at night with its lit sign" decoding="async" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a href="../assets/img/facade-wide-1672.webp" data-lb data-caption="The facade" data-alt="The branch facade at night with vertical gold slats" data-w="1672" data-h="941" aria-label="Enlarge image: The facade">
+            <img src="../assets/img/facade-wide-1672.webp" srcset="../assets/img/facade-wide-960.webp 960w, ../assets/img/facade-wide-1672.webp 1672w" sizes="(min-width: 900px) 13vw, 34vw" width="1672" height="941" alt="The branch facade at night with vertical gold slats" decoding="async" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a href="../assets/img/room-tall-1198.webp" data-lb data-caption="A treatment room, another angle" data-alt="A treatment room seen from above, with a massage bed and a marble wall" data-w="1198" data-h="1600" aria-label="Enlarge image: A treatment room, another angle">
+            <img src="../assets/img/room-tall-1198.webp" srcset="../assets/img/room-tall-720.webp 720w, ../assets/img/room-tall-1198.webp 1198w" sizes="(min-width: 900px) 13vw, 34vw" width="1198" height="1600" alt="A treatment room seen from above, with a massage bed and a marble wall" decoding="async" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a href="../assets/img/jacuzzi-814.webp" data-lb data-caption="The jacuzzi" data-alt="A jacuzzi tub under blue light" data-w="814" data-h="1448" aria-label="Enlarge image: The jacuzzi">
+            <img src="../assets/img/jacuzzi-814.webp" srcset="../assets/img/jacuzzi-560.webp 560w, ../assets/img/jacuzzi-814.webp 814w" sizes="(min-width: 900px) 13vw, 34vw" width="814" height="1448" alt="A jacuzzi tub under blue light" decoding="async" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a href="../assets/img/steam-room-540.webp" data-lb data-caption="A steam room, a still from the branch film" data-alt="A stone bench inside a glass room filled with steam" data-w="540" data-h="960" aria-label="Enlarge image: A steam room, a still from the branch film">
+            <img src="../assets/img/steam-room-540.webp" srcset="../assets/img/steam-room-540.webp 540w" sizes="(min-width: 900px) 13vw, 34vw" width="540" height="960" alt="A stone bench inside a glass room filled with steam" decoding="async" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a href="../assets/img/reception-540.webp" data-lb data-caption="Reception, a still from the branch film" data-alt="A seating corner in reception: a white armchair and a dark one in front of a wooden wall" data-w="540" data-h="960" aria-label="Enlarge image: Reception, a still from the branch film">
+            <img src="../assets/img/reception-540.webp" srcset="../assets/img/reception-540.webp 540w" sizes="(min-width: 900px) 13vw, 34vw" width="540" height="960" alt="A seating corner in reception: a white armchair and a dark one in front of a wooden wall" decoding="async" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a href="../assets/img/corridor-540.webp" data-lb data-caption="A corridor inside the branch, a still from the branch film" data-alt="A corridor inside View Spa Olaya with wooden doors, ending in a staircase under warm light" data-w="540" data-h="960" aria-label="Enlarge image: A corridor inside the branch, a still from the branch film">
+            <img src="../assets/img/corridor-540.webp" srcset="../assets/img/corridor-540.webp 540w" sizes="(min-width: 900px) 13vw, 34vw" width="540" height="960" alt="A corridor inside View Spa Olaya with wooden doors, ending in a staircase under warm light" decoding="async" loading="lazy">
+          </a>
+        </li>
+    </ul>
+  </section>
+
+  <section class="visit" id="location">
+    <div class="visit__media" data-map data-src="https://www.google.com/maps?q=%D9%81%D9%8A%D9%88+%D8%B3%D8%A8%D8%A7+%7C+%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D8%A7,+Olaya+St,+King+Fahd,+Riyadh+12271&ftid=0x3e2f1db3385ac7eb:0xb69c8f4ca3a68a79&output=embed" data-title="Map showing View Spa Olaya">
+      <picture>
+        <source media="(max-width: 720px)" srcset="../assets/img/entrance-tall-600.webp 600w, ../assets/img/entrance-tall-941.webp 941w" sizes="100vw" width="941" height="1672">
+        <img src="../assets/img/facade-wide-1672.webp" srcset="../assets/img/facade-wide-960.webp 960w, ../assets/img/facade-wide-1672.webp 1672w" sizes="100vw" width="1672" height="941" alt="The facade of View Spa Olaya at night: vertical gold slats and a lit sign with the centre’s name" loading="lazy" decoding="async">
+      </picture>
+    </div>
+    <div class="visit__card" data-reveal>
+      <h2>Olaya, King Fahd Road</h2>
+      <p class="visit__addr">King Fahd Road, behind Taiba Markets, Olaya, Riyadh</p>
+      <dl class="visit__rows">
+        <div><dt>Phone</dt><dd><a href="tel:+966599318619"><bdi>0599318619</bdi></a></dd></div>
+        <div><dt>Opening hours</dt><dd>Open 24 hours, according to the branch’s Google Maps page. Confirm the time on WhatsApp before you visit.</dd></div>
+      </dl>
+      <p class="visit__links">
+        <a class="textlink" href="https://maps.app.goo.gl/Xf6zrBSw4MUdJZVf7" target="_blank" rel="noopener">Open in Google Maps <svg class="arr" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a>
+        <a class="textlink" href="https://maps.app.goo.gl/Xf6zrBSw4MUdJZVf7" target="_blank" rel="noopener">Visitor reviews on Google Maps <svg class="arr" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a>
+        <button class="textlink" type="button" data-map-load hidden aria-describedby="map-note">Show the map <svg class="arr" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></button>
+      </p>
+      <p class="note" id="map-note" data-map-note hidden>The map loads from Google only when you press the button.</p>
+      <a class="btn btn--ink visit__book" href="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20at%20the%20Olaya%20branch." target="_blank" rel="noopener">Message us on WhatsApp</a>
+    </div>
+  </section>
+
+  <section class="reply" id="booking">
+    <div class="reply__grid">
+      <p class="reply__lead" data-reveal>Choose a service and we open WhatsApp with a ready message for you to review and send yourself. Your appointment is confirmed once you agree it with the branch team.</p>
+      <form class="card composer" action="https://wa.me/966599318619" method="get" target="_blank" rel="noopener" data-composer data-wa="966599318619" data-reveal style="--i:1">
+        <h2>Reserve your time</h2>
         <label for="svc">Service</label>
         <div class="select">
           <select id="svc" name="text"><option value="Hello, I would like to enquire about booking at the Olaya branch.">General enquiry</option><option value="Hello, I would like to enquire about booking a Swedish massage at the Olaya branch.">Swedish massage</option><option value="Hello, I would like to enquire about booking a Thai massage at the Olaya branch.">Thai massage</option><option value="Hello, I would like to enquire about booking a hot stone massage at the Olaya branch.">Hot stone massage</option><option value="Hello, I would like to enquire about booking a cupping massage at the Olaya branch.">Cupping massage</option><option value="Hello, I would like to enquire about booking a Moroccan bath at the Olaya branch.">Moroccan bath</option><option value="Hello, I would like to enquire about booking a steam bath at the Olaya branch.">Steam bath</option></select>
         </div>
-        <button class="btn btn--solid" type="submit">Open WhatsApp</button>
-        <a class="btn btn--solid" href="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20at%20the%20Olaya%20branch." target="_blank" rel="noopener" data-composer-link hidden>Open WhatsApp</a>
+        <button class="btn btn--ink" type="submit">Open WhatsApp</button>
+        <a class="btn btn--ink" href="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20at%20the%20Olaya%20branch." target="_blank" rel="noopener" data-composer-link hidden>Open WhatsApp</a>
         <p class="composer__alt">Or call us: <a href="tel:+966599318619"><bdi>0599318619</bdi></a></p>
       </form>
     </div>
@@ -318,39 +302,33 @@
 </main>
 
 <footer class="ftr">
-  <div class="wrap ftr__grid">
-    <div class="ftr__brand">
-      <img src="../assets/img/logo-olaya-640.webp" width="582" height="640" alt="View Spa Olaya" loading="lazy" decoding="async">
-      <p>Massage and Moroccan bath in Olaya, Riyadh.</p>
-    </div>
-    <nav aria-label="Sections">
-      <h2>Sections</h2>
+  <picture class="ftr__img">
+    <source media="(max-width: 720px)" srcset="../assets/img/room-tall-720.webp 720w, ../assets/img/room-tall-1198.webp 1198w" sizes="100vw" width="1198" height="1600">
+    <img src="../assets/img/room-wide-1672.webp" srcset="../assets/img/room-wide-960.webp 960w, ../assets/img/room-wide-1672.webp 1672w" sizes="100vw" width="1672" height="941" alt="" loading="lazy" decoding="async">
+  </picture>
+  <div class="ftr__top">
+    <nav aria-label="Page sections">
       <ul><li><a href="#services">Services</a></li><li><a href="#venue">The venue</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#location">Location</a></li><li><a href="#booking">Booking</a></li></ul>
     </nav>
-    <div>
-      <h2>Contact</h2>
-      <ul>
-        <li><a href="tel:+966599318619"><bdi>0599318619</bdi></a></li>
-        <li><a href="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20at%20the%20Olaya%20branch." target="_blank" rel="noopener">WhatsApp</a></li>
-        <li><a href="https://maps.app.goo.gl/Xf6zrBSw4MUdJZVf7" target="_blank" rel="noopener">Open in Google Maps</a></li>
-      </ul>
-    </div>
-    <div>
-      <h2>Policies</h2>
-      <ul>
-        <li><a href="https://view-spa.com/privacy-policy/" target="_blank" rel="noopener">Privacy policy</a></li>
-        <li><a href="https://view-spa.com/terms-conditions/" target="_blank" rel="noopener">Terms and conditions</a></li>
-        <li><a class="ftr__lang" href="../index.html" data-base="../index.html" data-lang-switch lang="ar" hreflang="ar">العربية</a></li>
-      </ul>
-    </div>
+    <ul class="ftr__contact">
+      <li><a href="tel:+966599318619"><bdi>0599318619</bdi></a></li>
+      <li><a href="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20at%20the%20Olaya%20branch." target="_blank" rel="noopener">WhatsApp</a></li>
+      <li><a href="https://maps.app.goo.gl/Xf6zrBSw4MUdJZVf7" target="_blank" rel="noopener">Open in Google Maps</a></li>
+    </ul>
   </div>
-  <div class="wrap ftr__base">
-    <p>© 2026 View Spa. All rights reserved.</p>
+  <div class="ftr__base">
+    <p class="ftr__name">View Spa</p>
+    <p class="ftr__legal">
+      <span>© 2026 View Spa. All rights reserved.</span>
+      <a href="https://view-spa.com/privacy-policy/" target="_blank" rel="noopener">Privacy policy</a>
+      <a href="https://view-spa.com/terms-conditions/" target="_blank" rel="noopener">Terms and conditions</a>
+      <a class="ftr__lang" href="../index.html" data-base="../index.html" data-lang-switch lang="ar" hreflang="ar">العربية</a>
+    </p>
   </div>
 </footer>
 
 <div class="dock" data-dock>
-  <a class="btn btn--solid" href="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20at%20the%20Olaya%20branch." target="_blank" rel="noopener">Book on WhatsApp</a>
+  <a class="btn" href="https://wa.me/966599318619?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20booking%20at%20the%20Olaya%20branch." target="_blank" rel="noopener" data-dock-book data-label="Book on WhatsApp" data-for="Book: {name}">Book on WhatsApp</a>
   <a class="dock__call" href="tel:+966599318619" aria-label="Call 0599318619"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2 2A16 16 0 0 1 4.5 5.500a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg></a>
 </div>
 
