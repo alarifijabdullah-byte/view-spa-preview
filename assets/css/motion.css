@@ -1,0 +1,154 @@
+/* VIEW SPA · motion layer (third pass).
+   The .gs class is set in <head> only when the visitor accepts motion, and is removed
+   again if the motion script fails to start, so nothing here can leave the page blank.
+   Libraries, served from assets/vendor: GSAP + ScrollTrigger, Lenis. */
+
+.pre, .prog, .cur { display: none; }
+.tour__pin { display: contents; }
+.tour__beats, .tour__bar, .tour__hint { display: none; }
+.tour canvas { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+/* ---------- smooth scrolling (Lenis) ---------- */
+html.lenis { scroll-behavior: auto; }
+html.lenis, html.lenis body { height: auto; }
+html.lenis.lenis-stopped { overflow: clip; }
+.lenis [data-lenis-prevent] { overscroll-behavior: contain; }
+
+/* ---------- preloader: the logo, a count, then the slats open ---------- */
+.gs:not(.seen) .pre {
+  --slat: 6.3%;
+  display: grid; place-items: center; position: fixed; inset: 0; z-index: 90;
+  background: var(--bg);
+  -webkit-mask-image: repeating-linear-gradient(to right, #000 0 var(--slat), transparent var(--slat) 6.25%); /* taste-skill-ignore: scrim under type, or a mask, not a fill */
+  mask-image: repeating-linear-gradient(to right, #000 0 var(--slat), transparent var(--slat) 6.25%); /* taste-skill-ignore: scrim under type, or a mask, not a fill */
+}
+.pre__in { display: grid; justify-items: center; gap: 26px; }
+.pre__in img { width: auto; height: 104px; }
+.pre__n { font: 300 var(--fs-sub)/1 var(--font); font-variant-numeric: tabular-nums; color: var(--accent); direction: ltr; }
+
+/* ---------- reading progress ---------- */
+.gs .prog { display: block; position: fixed; inset: 0 0 auto 0; z-index: 35; height: 2px; pointer-events: none; }
+.prog i { display: block; height: 100%; background: var(--accent); transform: scaleX(0); transform-origin: 0 50%; }
+[dir="rtl"] .prog i { transform-origin: 100% 50%; }
+
+/* ---------- pointer label over the gallery ---------- */
+@media (hover: hover) and (pointer: fine) {
+  .gs .cur {
+    display: grid; place-items: center; position: fixed; top: 0; left: 0; z-index: 40;
+    width: 84px; height: 84px; margin: -42px 0 0 -42px;
+    background: var(--accent); color: var(--paper-ink); font-size: var(--fs-small);
+    pointer-events: none; scale: 0; transition: scale 0.35s var(--ease);
+  }
+  .gs .cur.is-on { scale: 1; }
+}
+
+/* ---------- the band of service names ---------- */
+.mq {
+  display: grid; gap: 0.08em; overflow: clip;
+  padding-block: clamp(44px, 9vh, 110px) clamp(20px, 5vh, 56px);
+  font: 300 var(--fs-display)/1.4 var(--display);
+}
+html[lang="en"] .mq { line-height: 1.15; }
+.mq__row { display: flex; justify-content: center; white-space: nowrap; }
+.mq__row:nth-child(2) { color: var(--muted); }
+.mq__track { flex: none; display: flex; align-items: center; gap: 0.5em; padding-inline: 0.25em; will-change: transform; }
+.mq__track i { flex: none; width: 0.13em; height: 0.13em; background: var(--accent); }
+
+/* ---------- headings rise word by word ---------- */
+.w { display: inline-block; overflow: hidden; vertical-align: top; padding-block: 0.2em; margin-block: -0.2em; }
+.w__i { display: inline-block; will-change: transform; }
+.gs [data-split] { opacity: 1 !important; transform: none !important; visibility: hidden; }
+.gs [data-split].is-split { visibility: visible; }
+
+/* ---------- hero: the script takes over the entrance ---------- */
+.gs .hero__img, .gs .hero__img img { animation: none; -webkit-mask-image: none; mask-image: none; }
+.gs .hero__img { will-change: transform; }
+.gs .hero [data-line] { animation: none; transform: translateY(112%); }
+.gs .hero__mid > * { animation: none; opacity: 0; }
+
+/* ---------- services: the photograph changes with a wipe ---------- */
+.gs .svc__frame img {
+  opacity: 1; z-index: 1; transform: scale(1.06); clip-path: inset(100% 0 0 0);
+  transition: clip-path 0s 0.9s, transform 0s 0.9s;
+}
+.gs .svc__frame img.is-on {
+  z-index: 2; transform: none; clip-path: inset(0);
+  transition: clip-path 0.9s var(--ease), transform 1.6s var(--ease);
+}
+.mag { transition-property: background-color, color; }
+
+/* ---------- the walk: the official tour film, played by scrolling ---------- */
+.tour.is-scrub { display: block; justify-items: stretch; min-height: 0; height: 400svh; padding: 0; clip-path: none !important; }
+.tour.is-scrub .tour__pin {
+  position: sticky; top: 0; width: 100%; justify-self: stretch; height: 100svh; overflow: clip; isolation: isolate;
+  display: grid; grid-template-rows: auto auto 1fr auto auto; justify-items: start; row-gap: 10px;
+  padding: calc(var(--hdr) + 20px) var(--edge) calc(96px + env(safe-area-inset-bottom));
+}
+.tour.is-scrub .chap__media--film { transform: none; transition: none; }
+.tour.is-scrub .chap__title, .tour.is-scrub .tour__hint, .tour.is-scrub .tour__beats, .tour.is-scrub .tour__bar { position: relative; z-index: 2; }
+.tour.is-scrub .tour__hint { display: block; color: var(--ink); max-width: 30ch; }
+.tour.is-scrub .tour__beats { display: grid; grid-row: 4; }
+.tour.is-scrub .tour__bar { display: block; grid-row: 5; justify-self: stretch; height: 2px; background: rgba(243, 238, 229, 0.24); }
+.tour__bar i { display: block; height: 100%; background: var(--accent); transform: scaleX(0); transform-origin: 0 50%; }
+[dir="rtl"] .tour__bar i { transform-origin: 100% 50%; }
+.tour__beats li {
+  grid-area: 1 / 1; font: 300 var(--fs-h)/1.3 var(--display);
+  opacity: 0; transform: translateY(14px);
+  transition: opacity 0.4s ease, transform 0.5s var(--ease);
+}
+.tour__beats li.is-on { opacity: 1; transform: none; }
+@media (max-width: 899.98px) {
+  /* on a phone the film fills the screen and the words sit on it */
+  .tour.is-scrub .chap__media { position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; aspect-ratio: auto; }
+  .tour.is-scrub .tour__pin::after {
+    content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+    background: linear-gradient(180deg, rgba(20, 20, 18, 0.84) 0%, rgba(20, 20, 18, 0) 34%, rgba(20, 20, 18, 0) 56%, rgba(20, 20, 18, 0.88) 100%); /* taste-skill-ignore: scrim under type, or a mask, not a fill */
+  }
+  .tour.is-scrub .chap__foot { display: none; }
+}
+@media (min-width: 900px) {
+  .tour.is-scrub .tour__pin { display: block; padding-bottom: 44px; }
+  .tour.is-scrub .tour__hint { display: none; }
+  .tour.is-scrub .chap__title { position: absolute; }
+  .tour.is-scrub .tour__beats {
+    position: absolute; inset-inline-end: var(--edge); inset-block-start: 50%; translate: 0 -50%;
+    gap: 12px;
+  }
+  .tour.is-scrub .tour__beats li {
+    grid-area: auto; position: relative; padding-inline-start: 26px;
+    font: 400 var(--fs-sub)/1.4 var(--font); color: var(--muted);
+    opacity: 1; transform: none; transition: color 0.35s ease;
+  }
+  .tour.is-scrub .tour__beats li::before {
+    content: ""; position: absolute; inset-inline-start: 0; inset-block-start: 0.62em;
+    width: 9px; height: 9px; background: var(--accent);
+    opacity: 0; transform: scale(0.4); transition: opacity 0.3s ease, transform 0.3s var(--ease);
+  }
+  .tour.is-scrub .tour__beats li.is-on { color: var(--ink); }
+  .tour.is-scrub .tour__beats li.is-on::before { opacity: 1; transform: none; }
+  .tour.is-scrub .tour__bar { position: absolute; inset: auto 0 0 0; }
+}
+
+/* ---------- gallery: the room turns light, and on a desktop the row is walked sideways ---------- */
+.gs .gal { transition: background-color 0.8s ease, color 0.8s ease; }
+.gal.is-light { background: var(--paper); color: var(--paper-ink); }
+.gal.is-light .gal__title [data-count] { color: var(--paper-muted); }
+.gal.is-light .gal__row a { background: var(--paper-2); }
+.gal.is-light :focus-visible { outline-color: var(--accent-deep); }
+@media (min-width: 900px) {
+  .gal.is-pin {
+    height: 100svh; padding-block: calc(var(--hdr) + 3svh) 0; overflow: clip;
+    display: grid; grid-template-rows: auto 1fr; align-items: center;
+  }
+  .gal.is-pin .gal__row {
+    width: max-content; margin-top: 0; padding-block: 0; gap: 3.5vw; align-items: flex-start;
+    overflow: visible; scroll-snap-type: none; cursor: auto;
+    opacity: 1 !important; transition: none !important; will-change: transform;
+  }
+  .gal.is-pin .gal__row li { flex: none; height: min(56svh, 33vw); aspect-ratio: 2 / 3; }
+  .gal.is-pin .gal__row li:nth-child(even) { margin-top: 9svh; }
+  .gal.is-pin .gal__row a { height: 100%; aspect-ratio: auto; }
+}
+
+/* word wrappers stay inline inside titles whose lines are block spans */
+.about__title .w, .about__title .w__i { display: inline-block; }

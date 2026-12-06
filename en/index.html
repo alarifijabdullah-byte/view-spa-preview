@@ -25,11 +25,15 @@
 <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/cormorant-latin-300.woff2">
 <link rel="stylesheet" href="../assets/fonts/fonts.css">
 <link rel="stylesheet" href="../assets/css/site.css">
-<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="../assets/css/motion.css">
+<script>(function(){var h=document.documentElement,c=h.classList;c.add('js');try{if(matchMedia('(prefers-reduced-motion: no-preference)').matches){c.add('gs');if(sessionStorage.getItem('vsSeen'))c.add('seen');setTimeout(function(){if(!window.__vsMotion)c.remove('gs')},3500)}}catch(e){}})()</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"DaySpa","@id":"https://view-spa.com/#business","name":"View Spa Olaya","description":"A men’s centre for massage, Moroccan bath and steam in Olaya, Riyadh. Choose a service and message us on WhatsApp to arrange your visit.","url":"https://view-spa.com/en/","telephone":"+966599318619","image":"https://view-spa.com/assets/img/og-facade-1200.jpg","logo":"https://view-spa.com/assets/img/logo-olaya-640.webp","hasMap":"https://maps.app.goo.gl/Xf6zrBSw4MUdJZVf7","address":{"@type":"PostalAddress","streetAddress":"King Fahd Road, behind Taiba Markets, Olaya","addressLocality":"Riyadh","postalCode":"12271","addressCountry":"SA"}}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="pre" data-pre aria-hidden="true"><div class="pre__in"><img src="../assets/img/logo-olaya-320.webp" width="291" height="320" alt=""><span class="pre__n" data-pre-n>0</span></div></div>
+<div class="prog" aria-hidden="true"><i></i></div>
+<div class="cur" data-cur aria-hidden="true">View</div>
 
 <header class="hdr" data-header>
   <div class="hdr__in">
@@ -81,6 +85,11 @@
     </div>
   </section>
 
+  <div class="mq" aria-hidden="true">
+    <div class="mq__row" data-mq><div class="mq__track"><span>Swedish massage</span><i></i><span>Thai massage</span><i></i><span>Hot stones</span><i></i><span>Cupping</span><i></i><span>Swedish massage</span><i></i><span>Thai massage</span><i></i><span>Hot stones</span><i></i><span>Cupping</span><i></i><span>Swedish massage</span><i></i><span>Thai massage</span><i></i><span>Hot stones</span><i></i><span>Cupping</span><i></i><span>Swedish massage</span><i></i><span>Thai massage</span><i></i><span>Hot stones</span><i></i><span>Cupping</span><i></i></div></div>
+    <div class="mq__row" data-mq><div class="mq__track"><span>Moroccan bath</span><i></i><span>Steam bath</span><i></i><span>Olaya, Riyadh</span><i></i><span>Moroccan bath</span><i></i><span>Steam bath</span><i></i><span>Olaya, Riyadh</span><i></i><span>Moroccan bath</span><i></i><span>Steam bath</span><i></i><span>Olaya, Riyadh</span><i></i><span>Moroccan bath</span><i></i><span>Steam bath</span><i></i><span>Olaya, Riyadh</span><i></i></div></div>
+  </div>
+
   <section class="about" id="about">
     <div class="about__pin">
       <h2 class="about__title"><span>Marble, wood</span> <span>and warm light</span></h2>
@@ -113,7 +122,7 @@
   <section class="svc" id="services">
     <div class="svc__grid">
       <div class="svc__head">
-        <h2 data-reveal>Choose your session</h2>
+        <h2 data-reveal data-split>Choose your session</h2>
         <p class="lede" data-reveal style="--i:1">Duration and price depend on the service. The team confirms both when you get in touch.</p>
       </div>
       <div class="svc__stage">
@@ -172,21 +181,27 @@
   </section>
 
   <section class="venue" id="venue">
-    <article class="chap chap--1" data-chap>
-      <h2 class="chap__title" data-reveal>See the branch before you visit</h2>
+    <article class="chap chap--1 tour" data-chap data-tour data-frames="119" data-src="../assets/tour/540/">
+      <div class="tour__pin">
+      <h2 class="chap__title" data-reveal data-split>See the branch before you visit</h2>
       <div class="chap__media chap__media--film" data-film>
           <video muted loop playsinline controls preload="none" width="540" height="960" poster="../assets/video/tour-poster.jpg" aria-label="See the branch before you visit">
             <source src="../assets/video/tour-olaya.mp4" type="video/mp4">
           </video>
           <button class="chap__toggle" type="button" data-film-toggle hidden aria-pressed="false" data-pause="Pause the film" data-resume="Play the film" aria-label="Play the film"><span data-ico-play><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span data-ico-pause hidden><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13M16 5.5v13" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></button>
+          <canvas data-tour-canvas width="540" height="960" hidden role="img" aria-label="See the branch before you visit"></canvas>
         </div>
+      <p class="note tour__hint">Scroll to walk through the branch, from the facade to the jacuzzi.</p>
+      <ol class="tour__beats" aria-hidden="true"><li data-beat="0" class="is-on">The facade</li><li data-beat="0.085">Reception</li><li data-beat="0.21">A room door</li><li data-beat="0.335">Inside a room</li><li data-beat="0.48">Steam</li><li data-beat="0.715">A treatment room</li><li data-beat="0.84">The jacuzzi</li></ol>
+      <div class="tour__bar" aria-hidden="true"><i data-tour-bar></i></div>
       <div class="chap__foot" data-reveal style="--i:1">
-        <p>A 25-second walk from the entrance to the rooms, without sound.</p>
+        <p data-scrub="Scroll to walk through the branch, from the facade to the jacuzzi.">A 25-second walk from the entrance to the rooms, without sound.</p>
         <a class="textlink" href="#location">Location and contact <svg class="arr" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a>
+      </div>
       </div>
     </article>
     <article class="chap chap--2" data-chap>
-      <h3 class="chap__title" data-reveal>The jacuzzi</h3>
+      <h3 class="chap__title" data-reveal data-split>The jacuzzi</h3>
       <div class="chap__media chap__media--photo" data-shutter><img src="../assets/img/jacuzzi-814.webp" srcset="../assets/img/jacuzzi-560.webp 560w, ../assets/img/jacuzzi-814.webp 814w" sizes="(min-width: 900px) 40vw, 80vw" width="814" height="1448" alt="A jacuzzi tub under blue light" decoding="async" loading="lazy"></div>
       <div class="chap__foot" data-reveal style="--i:1">
         <p>The jacuzzi tub at the branch. Ask the team whether it is available before your visit.</p>
@@ -194,7 +209,7 @@
       </div>
     </article>
     <article class="chap chap--3" data-chap>
-      <h3 class="chap__title" data-reveal>Reception and corridors</h3>
+      <h3 class="chap__title" data-reveal data-split>Reception and corridors</h3>
       <div class="chap__media chap__media--film" data-film>
           <video muted loop playsinline controls preload="none" width="540" height="960" poster="../assets/video/spa-poster.jpg" aria-label="Reception and corridors">
             <source src="../assets/video/spa-olaya.mp4" type="video/mp4">
@@ -209,7 +224,7 @@
   </section>
 
   <section class="gal" id="gallery">
-    <h2 class="gal__title" data-reveal>Photographs from the Olaya branch <span>9</span></h2>
+    <h2 class="gal__title" data-reveal data-split>Photographs from the Olaya branch <span data-count>9</span></h2>
     <ul class="gal__row" data-gallery data-reveal style="--i:1">
         <li>
           <a href="../assets/img/room-wide-1672.webp" data-lb data-caption="A treatment room" data-alt="A treatment room with a massage bed, a dark sofa, and marble and wood walls" data-w="1672" data-h="941" aria-label="Enlarge image: A treatment room">
@@ -267,7 +282,7 @@
       </picture>
     </div>
     <div class="visit__card" data-reveal>
-      <h2>Olaya, King Fahd Road</h2>
+      <h2 data-split>Olaya, King Fahd Road</h2>
       <p class="visit__addr">King Fahd Road, behind Taiba Markets, Olaya, Riyadh</p>
       <dl class="visit__rows">
         <div><dt>Phone</dt><dd><a href="tel:+966599318619"><bdi>0599318619</bdi></a></dd></div>
@@ -287,7 +302,7 @@
     <div class="reply__grid">
       <p class="reply__lead" data-reveal>Choose a service and we open WhatsApp with a ready message for you to review and send yourself. Your appointment is confirmed once you agree it with the branch team.</p>
       <form class="card composer" action="https://wa.me/966599318619" method="get" target="_blank" rel="noopener" data-composer data-wa="966599318619" data-reveal style="--i:1">
-        <h2>Reserve your time</h2>
+        <h2 data-split>Reserve your time</h2>
         <label for="svc">Service</label>
         <div class="select">
           <select id="svc" name="text"><option value="Hello, I would like to enquire about booking at the Olaya branch.">General enquiry</option><option value="Hello, I would like to enquire about booking a Swedish massage at the Olaya branch.">Swedish massage</option><option value="Hello, I would like to enquire about booking a Thai massage at the Olaya branch.">Thai massage</option><option value="Hello, I would like to enquire about booking a hot stone massage at the Olaya branch.">Hot stone massage</option><option value="Hello, I would like to enquire about booking a cupping massage at the Olaya branch.">Cupping massage</option><option value="Hello, I would like to enquire about booking a Moroccan bath at the Olaya branch.">Moroccan bath</option><option value="Hello, I would like to enquire about booking a steam bath at the Olaya branch.">Steam bath</option></select>
@@ -342,6 +357,10 @@
   <button class="iconbtn lb__nav lb__next" type="button" data-lb-next aria-label="Next image"><svg class="arr" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></button>
 </dialog>
 
+<script src="../assets/vendor/gsap.min.js" defer></script>
+<script src="../assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../assets/vendor/lenis.min.js" defer></script>
+<script src="../assets/js/motion.js" defer></script>
 <script src="../assets/js/site.js" defer></script>
 </body>
 </html>

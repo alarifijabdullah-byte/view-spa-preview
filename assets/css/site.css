@@ -318,7 +318,7 @@ html[lang="en"] .chap__title { font-size: calc(var(--fs-sub) * 1.2); line-height
 .gal { padding-block: clamp(96px, 20vh, 220px); }
 .gal__title { padding-inline: var(--edge); font: 300 var(--fs-sub)/1.4 var(--display); }
 html[lang="en"] .gal__title { font-size: calc(var(--fs-sub) * 1.2); }
-.gal__title span { margin-inline-start: 10px; font: 400 var(--fs-small)/1 var(--font); color: var(--muted); }
+.gal__title [data-count] { margin-inline-start: 10px; font: 400 var(--fs-small)/1 var(--font); color: var(--muted); }
 .gal__row {
   display: flex; gap: 5vw; margin-top: 28px; padding: 4vw var(--edge);
   overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x proximity;
